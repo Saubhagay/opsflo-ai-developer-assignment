@@ -1,0 +1,31 @@
+complaint,category,priority
+Motor is overheating and there is a burning smell,Electrical,High
+Wiring near the control panel is damaged and exposed,Electrical,High
+The main breaker for line 2 keeps tripping every hour or so,Electrical,Medium
+Packing machine has no power and won't start since the morning shift,Electrical,High
+Sparks coming from the junction box behind press 4,Electrical,High
+One of the indicator lamps on the control panel is burnt out,Electrical,Low
+The drive shows an overcurrent fault and the line is down,Electrical,High
+Motor hums louder than usual but the line is running,Electrical,Medium
+Conveyor belt is making a squealing noise,Mechanical,Medium
+Belt has drifted to the left and is rubbing on the frame,Mechanical,Medium
+Hydraulic oil is dripping slowly from the press cylinder,Mechanical,Medium
+Gearbox seized and the mixer has stopped,Mechanical,High
+The guard over the rollers came off and people are reaching past it,Mechanical,High
+Bearing on the exhaust fan is grinding and getting worse,Mechanical,Medium
+Paint is peeling off the pump housing,Mechanical,Low
+A valve handle is slightly stiff but still turns fine,Mechanical,Low
+Temperature sensor is not responding,Sensor,Medium
+Pressure gauge reads zero even though the press is working normally,Sensor,Medium
+Level readings on tank 3 jump up and down for no reason,Sensor,Medium
+Vibration probe on the compressor shows no data since the software update,Sensor,Medium
+The thermocouple on the oven is off by about one degree compared to the handheld,Sensor,Low
+Proximity sensor missed a part and the robot arm nearly hit an operator,Sensor,High
+Motor temperature sensor shows 400 C but the motor is cool to touch,Sensor,Medium
+Something is wrong with the machine,Unknown,Medium
+Machine 7 stopped and nobody knows why,Unknown,High
+It is doing that thing again,Unknown,Medium
+Line 1 feels slower than last week,Unknown,Medium
+Operator says the packer is acting weird,Unknown,Medium
+Pump motor trips the breaker because the pump shaft is jammed,Mechanical,High
+machin band ho gayi hai aur dhuan nikal raha hai,Unknown,High

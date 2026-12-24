@@ -1,0 +1,26 @@
+ok   0.705  How much sag should the conveyor belt have?
+ok   0.778  Why is my conveyor belt vibrating?
+ok   0.738  The belt keeps wandering to one side, what do I do?
+ok   0.441  At what temperature should I stop the motor?
+ok   0.506  Motor makes a humming sound but the shaft isn't moving
+MISS 0.483  Is 3 megaohms OK for motor insulation?
+       answered, missing ['dry']: No, 3 megaohms is not acceptable. The insulation resistance test requires 5 megaohms or more; if the reading is between 1 and 5 megaohms, the motor should be dried and tested again. Isolate and lock out the motor, then disconnect the supply cables.
+ok   0.720  How often should PT100 probes be calibrated?
+ok   0.531  The pressure signal is 3.5 mA, what does that mean?
+ok   0.531  What must I do before starting a repair?
+ok   0.502  How long do I wait before opening a drive panel?
+ok   0.534  Can I use water on an electrical fire?
+ok   0.630  A coworker went home and left a padlock on the machine. Who can take it off?
+ok   0.334  Which jobs are done every month?
+ok   0.608  What oil does the HP-60 press take and how much?
+ok   0.563  How do I find a hydraulic leak safely?
+ok   0.115  Who invented the telephone?  (refused before LLM)
+ok   0.044  What is the capital of France?  (refused before LLM)
+ok   0.276  How do I replace the compressor's piston rings?  (refused by LLM)
+ok   0.715  What is the working pressure of the HP-90 press?  (refused by LLM)
+ok   0.465  How much does a new BC-200 conveyor cost?  (refused by LLM)
+ok   0.512  How do I calibrate a flow meter?  (refused by LLM)
+
+Right section retrieved:  15/15
+Answer has the key facts: 14/15
+Out-of-scope refused:     6/6

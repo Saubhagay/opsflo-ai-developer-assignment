@@ -1,0 +1,179 @@
+[
+  {
+    "time": "2026-12-24T09:56:03+00:00",
+    "question": "Why is my conveyor belt vibrating?",
+    "status": "answered",
+    "answer": "Vibration usually comes from a worn roller bearing, a damaged splice, or a loose drive mounting. Tighten the drive mounting bolts to 85 Nm and check the splice and bearings; if vibration persists, inspect the gearbox alignment.",
+    "safety": [
+      "Stop and lock out the conveyor, then spin each roller by hand."
+    ],
+    "sources": [
+      "conveyor_belt_manual.md#4"
+    ],
+    "retrieved": [
+      {
+        "id": "conveyor_belt_manual.md#4",
+        "text": "Belt Conveyor Manual (BC-200 series) - Vibration\nVibration on the BC-200 most often comes from a worn roller bearing, a damaged splice or a loose drive mounting. Stop and lock out the conveyor, then spin each roller by hand. A roller that feels rough or wobbles must be replaced. Check the splice for lifted edges and tighten the drive mounting bolts to 85 Nm. If vibration continues after these checks, inspect the gearbox alignment.",
+        "similarity": 0.778
+      },
+      {
+        "id": "conveyor_belt_manual.md#3",
+        "text": "Belt Conveyor Manual (BC-200 series) - Belt tracking\nA belt that drifts to one side is usually caused by misaligned idlers, uneven loading or build-up on the tail pulley.  \n1. Clean the tail pulley and return rollers.\n2. Check that material lands in the centre of the belt.\n3. Run the belt empty and find where the drift starts.\n4. Adjust the idler just before that point. Move it no more than 3 mm at a time and let the belt run three full turns before adjusting again.",
+        "similarity": 0.614
+      },
+      {
+        "id": "conveyor_belt_manual.md#5",
+        "text": "Belt Conveyor Manual (BC-200 series) - Belt slip\nIf the drive pulley turns but the belt lags, check the tension first. Then check for oil or water on the pulley and wear on the pulley lagging. Replace the lagging when the groove depth is under 2 mm.",
+        "similarity": 0.6
+      },
+      {
+        "id": "conveyor_belt_manual.md#1",
+        "text": "Belt Conveyor Manual (BC-200 series) - Daily inspection\nWalk the full length of the conveyor before the first shift. Look for frayed belt edges, material build-up on the rollers and loose guards. Listen for squealing or grinding at the drive end. Record anything unusual in the shift log.",
+        "similarity": 0.585
+      },
+      {
+        "id": "conveyor_belt_manual.md#2",
+        "text": "Belt Conveyor Manual (BC-200 series) - Belt tension\nMeasure sag midway between two carrying idlers with the belt empty and stopped. Sag should be between 10 mm and 15 mm. If it is more than 15 mm, tighten both take-up screws by the same amount, a half turn at a time, and measure again. Over-tensioning shortens bearing life, so do not go below 10 mm.",
+        "similarity": 0.53
+      },
+      {
+        "id": "preventive_schedule.md#3",
+        "text": "Preventive Maintenance Schedule - Monthly\nGrease conveyor roller bearings and check the drive mounting bolts. Test every emergency stop and record the result. Check hydraulic hoses for cracks and wear.",
+        "similarity": 0.407
+      }
+    ]
+  },
+  {
+    "time": "2026-12-24T09:56:07+00:00",
+    "question": "Is 3 megaohms OK for motor insulation?",
+    "status": "answered",
+    "answer": "No, 3 megaohms is not acceptable. The insulation resistance test requires 5 megaohms or more; if the reading is between 1 and 5 megaohms, the motor should be dried and tested again.",
+    "safety": [
+      "Isolate and lock out the motor, then disconnect the supply cables."
+    ],
+    "sources": [
+      "motor_troubleshooting.md#3"
+    ],
+    "retrieved": [
+      {
+        "id": "motor_troubleshooting.md#3",
+        "text": "Three-Phase Induction Motor Troubleshooting - Insulation resistance test\nIsolate and lock out the motor, then disconnect the supply cables. Apply 500 V DC between each winding and earth for 60 seconds. A reading of 5 megaohms or more is acceptable. Between 1 and 5 megaohms, dry the motor and test again. Below 1 megaohm, send the motor for rewinding.",
+        "similarity": 0.483
+      },
+      {
+        "id": "preventive_schedule.md#5",
+        "text": "Preventive Maintenance Schedule - Yearly\nChange gearbox oil and hydraulic oil filters. Do an insulation resistance test on all motors above 5 kW. Review the maintenance history and update this schedule.",
+        "similarity": 0.379
+      },
+      {
+        "id": "motor_troubleshooting.md#4",
+        "text": "Three-Phase Induction Motor Troubleshooting - Bearing noise\nRumbling points to worn races and squealing points to lack of grease. Add grease with the motor running slowly, using the amount on the nameplate. Too much grease also causes overheating.",
+        "similarity": 0.31
+      },
+      {
+        "id": "motor_troubleshooting.md#1",
+        "text": "Three-Phase Induction Motor Troubleshooting - Overheating\nThe motor housing should stay below 80 C in normal running. Above 90 C, stop the motor and let it cool before inspecting it.  \nCommon causes, in the order they should be checked:  \n1. Blocked ventilation: clean the fan cover and cooling fins.\n2. Overload: compare the running current with the nameplate value.\n3. Voltage imbalance: measure all three phases. Imbalance above 2 percent must be corrected at the supply.\n4. Worn bearings: listen for rumbling and check for grease leaking from the seals.  \nA burning smell means the winding insulation may be damaged. Do not restart the motor until an electrician has done an insulation resistance test.",
+        "similarity": 0.283
+      }
+    ]
+  },
+  {
+    "time": "2026-12-24T09:56:09+00:00",
+    "question": "What must I do before starting a repair?",
+    "status": "answered",
+    "answer": "Before starting a repair, lock out the machine: inform the operator and shift supervisor, stop the machine with its normal controls, switch off the main isolator, fit your own padlock and tag, release stored energy (bleed hydraulic and air pressure, block any raised parts), and then try to start the machine to prove it is dead.",
+    "safety": [
+      "No guard may be opened and no repair may start until the machine is locked out.",
+      "1. Tell the operator and the shift supervisor.",
+      "2. Stop the machine with its normal controls.",
+      "3. Switch off the main isolator.",
+      "4. Fit your own padlock and tag. Each person working on the machine fits their own lock.",
+      "5. Release stored energy: bleed hydraulic and air pressure, and block any raised parts.",
+      "6. Try to start the machine to prove that it is dead."
+    ],
+    "sources": [
+      "safety_lockout.md#1"
+    ],
+    "retrieved": [
+      {
+        "id": "preventive_schedule.md#3",
+        "text": "Preventive Maintenance Schedule - Monthly\nGrease conveyor roller bearings and check the drive mounting bolts. Test every emergency stop and record the result. Check hydraulic hoses for cracks and wear.",
+        "similarity": 0.531
+      },
+      {
+        "id": "preventive_schedule.md#2",
+        "text": "Preventive Maintenance Schedule - Weekly\nClean motor fan covers. Check conveyor belt tracking and tension. Drain water from the compressed air filters.",
+        "similarity": 0.423
+      },
+      {
+        "id": "safety_lockout.md#5",
+        "text": "Lockout and Repair Safety Procedure - Protective equipment\nSafety glasses and safety shoes are required in all maintenance areas. Wear hearing protection above 85 dB and cut-resistant gloves when handling belts or sheet metal. Do not wear gloves near rotating shafts.",
+        "similarity": 0.414
+      },
+      {
+        "id": "preventive_schedule.md#5",
+        "text": "Preventive Maintenance Schedule - Yearly\nChange gearbox oil and hydraulic oil filters. Do an insulation resistance test on all motors above 5 kW. Review the maintenance history and update this schedule.",
+        "similarity": 0.395
+      },
+      {
+        "id": "safety_lockout.md#1",
+        "text": "Lockout and Repair Safety Procedure - Before any repair\nNo guard may be opened and no repair may start until the machine is locked out.  \n1. Tell the operator and the shift supervisor.\n2. Stop the machine with its normal controls.\n3. Switch off the main isolator.\n4. Fit your own padlock and tag. Each person working on the machine fits their own lock.\n5. Release stored energy: bleed hydraulic and air pressure, and block any raised parts.\n6. Try to start the machine to prove that it is dead.",
+        "similarity": 0.39
+      },
+      {
+        "id": "safety_lockout.md#4",
+        "text": "Lockout and Repair Safety Procedure - Smoke or fire\nPress the emergency stop, clear the area and raise the alarm. Use only CO2 or dry powder extinguishers on electrical equipment. Never use water.",
+        "similarity": 0.374
+      }
+    ]
+  },
+  {
+    "time": "2026-12-24T09:56:45+00:00",
+    "question": "Who invented the telephone?",
+    "status": "not_found",
+    "answer": "The maintenance documents don't contain enough information to answer this.",
+    "safety": [],
+    "sources": [],
+    "retrieved": []
+  },
+  {
+    "time": "2026-12-24T09:56:59+00:00",
+    "question": "What is the working pressure of the HP-90 press?",
+    "status": "not_found",
+    "answer": "The maintenance documents don't contain enough information to answer this.",
+    "safety": [],
+    "sources": [],
+    "retrieved": [
+      {
+        "id": "hydraulic_press.md#1",
+        "text": "Hydraulic Press Maintenance Guide (HP-60) - Normal operating values\nWorking pressure is 180 bar and the relief valve is set to 210 bar. Oil temperature should be between 35 C and 55 C. Stop the press if the oil goes above 65 C.",
+        "similarity": 0.715
+      },
+      {
+        "id": "hydraulic_press.md#4",
+        "text": "Hydraulic Press Maintenance Guide (HP-60) - Oil change\nUse ISO VG 46 hydraulic oil. The tank holds 120 litres. Change the oil every 4000 running hours or when a sample looks milky, which means that water has got in. Replace the return filter at the same time.",
+        "similarity": 0.539
+      },
+      {
+        "id": "hydraulic_press.md#2",
+        "text": "Hydraulic Press Maintenance Guide (HP-60) - Slow or weak ram\nCheck the oil level first, then the suction filter. If both are fine, compare the pump pressure with the working pressure. Low pressure with a noisy pump suggests air in the suction line. Low pressure with a quiet pump suggests a worn pump or a leaking relief valve.",
+        "similarity": 0.468
+      },
+      {
+        "id": "hydraulic_press.md#3",
+        "text": "Hydraulic Press Maintenance Guide (HP-60) - Oil leaks\nNever search for a leak with your hand. Oil under pressure can pass through skin. Hold a piece of cardboard near the hose instead. Lower the ram, lock out the press and bleed the pressure before tightening any fitting. A hose with visible cracks must be replaced and not repaired.",
+        "similarity": 0.428
+      },
+      {
+        "id": "sensor_guide.md#2",
+        "text": "Sensor Inspection and Calibration Guide - Pressure transmitters\nTransmitters give a 4-20 mA signal. A signal below 3.8 mA means a broken wire or loss of supply. To zero the transmitter, isolate it from the process, vent it to atmosphere and press the zero button for 5 seconds. Calibrate every 12 months using a dead-weight tester.",
+        "similarity": 0.327
+      },
+      {
+        "id": "sensor_guide.md#1",
+        "text": "Sensor Inspection and Calibration Guide - Temperature sensors\nThe plant uses PT100 probes. If a probe shows no reading, check the connector and cable first, since most failures are broken wires near the probe head. At 0 C a healthy PT100 measures 100 ohms, and at 100 C it measures about 138.5 ohms.  \nCalibrate every 6 months against a reference thermometer at two points, an ice bath and boiling water. Replace the probe if the error is more than 1.5 C at either point.",
+        "similarity": 0.27
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+Rules: category 27/30, priority 22/30
+  Wiring near the control panel is damaged and exposed
+    expected Electrical/High, got Electrical/Medium
+  One of the indicator lamps on the control panel is burnt out
+    expected Electrical/Low, got Electrical/Medium
+  The drive shows an overcurrent fault and the line is down
+    expected Electrical/High, got Unknown/Medium
+  The guard over the rollers came off and people are reaching past it
+    expected Mechanical/High, got Mechanical/Medium
+  Vibration probe on the compressor shows no data since the software update
+    expected Sensor/Medium, got Mechanical/Medium
+  The thermocouple on the oven is off by about one degree compared to the handheld
+    expected Sensor/Low, got Sensor/Medium
+  Proximity sensor missed a part and the robot arm nearly hit an operator
+    expected Sensor/High, got Sensor/Medium
+  Pump motor trips the breaker because the pump shaft is jammed
+    expected Mechanical/High, got Electrical/Medium
+  machin band ho gayi hai aur dhuan nikal raha hai
+    expected Unknown/High, got Unknown/Medium
+
+LLM + safety rule: category 29/30, priority 29/30
+  The main breaker for line 2 keeps tripping every hour or so
+    expected Electrical/Medium, got Electrical/High
+  machin band ho gayi hai aur dhuan nikal raha hai
+    expected Unknown/High, got Electrical/High
+

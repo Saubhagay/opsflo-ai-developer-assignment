@@ -1,0 +1,23 @@
+[
+  {"question": "How much sag should the conveyor belt have?", "source": "conveyor_belt_manual.md#2", "facts": ["10 mm", "15 mm"]},
+  {"question": "Why is my conveyor belt vibrating?", "source": "conveyor_belt_manual.md#4", "facts": ["bearing", "splice", "lock out"]},
+  {"question": "The belt keeps wandering to one side, what do I do?", "source": "conveyor_belt_manual.md#3", "facts": ["idler"]},
+  {"question": "At what temperature should I stop the motor?", "source": "motor_troubleshooting.md#1", "facts": ["90"]},
+  {"question": "Motor makes a humming sound but the shaft isn't moving", "source": "motor_troubleshooting.md#2", "facts": ["phase"]},
+  {"question": "Is 3 megaohms OK for motor insulation?", "source": "motor_troubleshooting.md#3", "facts": ["dry|dried"]},
+  {"question": "How often should PT100 probes be calibrated?", "source": "sensor_guide.md#1", "facts": ["6 months"]},
+  {"question": "The pressure signal is 3.5 mA, what does that mean?", "source": "sensor_guide.md#2", "facts": ["broken wire"]},
+  {"question": "What must I do before starting a repair?", "source": "safety_lockout.md#1", "facts": ["isolator", "lock"]},
+  {"question": "How long do I wait before opening a drive panel?", "source": "safety_lockout.md#3", "facts": ["10 minutes", "electrician", "zero voltage"]},
+  {"question": "Can I use water on an electrical fire?", "source": "safety_lockout.md#4", "facts": ["CO2"]},
+  {"question": "A coworker went home and left a padlock on the machine. Who can take it off?", "source": "safety_lockout.md#2", "facts": ["maintenance manager"]},
+  {"question": "Which jobs are done every month?", "source": "preventive_schedule.md#3", "facts": ["emergency stop", "hoses"]},
+  {"question": "What oil does the HP-60 press take and how much?", "source": "hydraulic_press.md#4", "facts": ["VG 46", "120"]},
+  {"question": "How do I find a hydraulic leak safely?", "source": "hydraulic_press.md#3", "facts": ["cardboard"]},
+  {"question": "Who invented the telephone?", "source": null},
+  {"question": "What is the capital of France?", "source": null},
+  {"question": "How do I replace the compressor's piston rings?", "source": null},
+  {"question": "What is the working pressure of the HP-90 press?", "source": null},
+  {"question": "How much does a new BC-200 conveyor cost?", "source": null},
+  {"question": "How do I calibrate a flow meter?", "source": null}
+]

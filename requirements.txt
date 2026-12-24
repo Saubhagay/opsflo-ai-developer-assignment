@@ -1,0 +1,2 @@
+-r task-1-maintenance-agent/requirements.txt
+-r task-4-rag-assistant/requirements.txt
