@@ -19,6 +19,10 @@ class LLMUnavailable(Exception):
     pass
 
 
+class RateLimited(LLMUnavailable):
+    pass
+
+
 class InvalidOutput(Exception):
     pass
 
@@ -71,14 +75,13 @@ def _client() -> Groq:
     api_key = os.getenv("GROQ_API_KEY")
     if not api_key:
         raise LLMUnavailable("GROQ_API_KEY is not set, see .env.example")
-    # the free tier has a per-minute limit; the client waits and retries on 429
-    return Groq(api_key=api_key, timeout=30, max_retries=5)
+    return Groq(api_key=api_key, timeout=30)
 
 
-def classify_with_llm(complaint: str) -> Classification:
+def _call_model(complaint: str, model: str, retries: int) -> Classification:
     try:
-        response = _client().chat.completions.create(
-            model=os.getenv("GROQ_MODEL", DEFAULT_MODEL),
+        response = _client().with_options(max_retries=retries).chat.completions.create(
+            model=model,
             temperature=0,
             messages=[
                 {"role": "system", "content": SYSTEM_PROMPT},
@@ -94,7 +97,7 @@ def classify_with_llm(complaint: str) -> Classification:
             },
         )
     except RateLimitError as err:
-        raise LLMUnavailable("Groq rate limit reached, try again later") from err
+        raise RateLimited("Groq rate limit reached, try again later") from err
     except BadRequestError as err:
         # Groq answers 400 when the model's own output breaks the schema
         if "json_validate_failed" in str(err):
@@ -106,6 +109,18 @@ def classify_with_llm(complaint: str) -> Classification:
         return Classification.model_validate_json(response.choices[0].message.content or "")
     except ValidationError as err:
         raise InvalidOutput(f"{err.error_count()} validation errors") from err
+
+
+def classify_with_llm(complaint: str) -> Classification:
+    """Use the first model in GROQ_MODEL that is not over its rate limit."""
+    models = [m.strip() for m in os.getenv("GROQ_MODEL", DEFAULT_MODEL).split(",")]
+    for model in models[:-1]:
+        try:
+            return _call_model(complaint, model, retries=0)
+        except RateLimited:
+            continue
+    # nothing left to switch to, so let the client wait out a per-minute limit
+    return _call_model(complaint, models[-1], retries=5)
 
 
 def apply_safety_rule(complaint: str, result: Classification) -> Classification:

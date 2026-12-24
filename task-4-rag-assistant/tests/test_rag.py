@@ -91,6 +91,22 @@ def test_invalid_output_is_retried_once(monkeypatch):
     assert assistant.llm.generate("q", [CHUNK]) is good
 
 
+def test_next_model_is_used_when_one_is_rate_limited(monkeypatch):
+    good = LLMAnswer(answerable=True, answer="10 mm", sources=["manual.md#1"])
+    tried = []
+
+    def call(_question, _chunks, model, retries):
+        tried.append(model)
+        if model == "first":
+            raise assistant.llm.RateLimited("limit")
+        return good
+
+    monkeypatch.setattr(assistant.llm, "GROQ_MODEL", "first, second")
+    monkeypatch.setattr(assistant.llm, "_call_model", call)
+    assert assistant.llm.generate("q", [CHUNK]) is good
+    assert tried == ["first", "second"]
+
+
 def test_search_finds_the_right_document(tmp_path):
     """Uses the real embedding model, so the first run downloads it (about 80 MB)."""
     store = VectorStore(tmp_path / "db")
